@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TROQUE AQUI: Nome do Projeto na aba do navegador -->
+  <title>TechFounder — MVP Ideathon FASUP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGAÇÃO -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <!-- TROQUE AQUI: Nome do Projeto -->
+      <a href="#" class="logo">TechFounder</a>
+      <nav class="nav-links">
+        <a href="#problema">Problema & Solução</a>
+        <a href="#casos-de-uso">Casos de Uso</a>
+        <a href="#arquitetura">Arquitetura</a>
+        <a href="#vitrine">Vitrine & Lógica</a>
+        <a href="#lgpd">LGPD</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SEÇÃO 1: HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Ideathon FASUP • GTI 1º + ADS 3º</span>
+      <!-- TROQUE AQUI: Nome do Projeto -->
+      <h1>TechFounder</h1>
+      <!-- TROQUE AQUI: Proposta de Valor em 1 frase -->
+      <p class="subtitle">Recupere objetos perdidos no campus de forma rápida, organizada e segura.</p>
+      <div class="hero-actions">
+        <a href="#arquitetura" class="btn-primary">Explorar Fluxo no Excalidraw</a>
+        <a href="#vitrine" class="btn-secondary">Ver Vitrine MVP</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2: PROBLEMA E SOLUÇÃO -->
+  <section id="problema" class="section">
+    <div class="container grid-2">
+      <div class="card">
+        <h3>O Problema Real</h3>
+        <!-- TROQUE AQUI: Descrição do problema do Google Docs -->
+        <p>Objetos esquecidos nas salas e laboratórios da faculdade acabam se perdendo ou ficam guardados sem que o dono saiba onde procurar.</p>
+      </div>
+      <div class="card card-accent">
+        <h3>A Nossa Solução</h3>
+        <!-- TROQUE AQUI: Descrição da solução MVP do Google Docs -->
+        <p>Um mural digital centralizado onde qualquer pessoa registra um item encontrado e o aluno consegue localizar e reivindicar o pertence com segurança.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3: DOIS CASOS DE USO PRINCIPAIS -->
+  <section id="casos-de-uso" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title">Casos de Uso Principais</h2>
+      <p class="section-desc">As duas ações essenciais que o usuário realiza no sistema.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag">Caso de Uso 01</span>
+          <!-- TROQUE AQUI: Título e descrição do Caso de Uso 1 -->
+          <h3>Cadastrar Item Encontrado</h3>
+          <p>O usuário informa o nome do objeto, descrição, local onde foi achado e data de recebimento para registrar no banco de dados.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Caso de Uso 02</span>
+          <!-- TROQUE AQUI: Título e descrição do Caso de Uso 2 -->
+          <h3>Buscar e Reivindicar Objeto</h3>
+          <p>O aluno consulta a lista de itens disponíveis na vitrine, identifica seu pertence e solicita a retirada mediante confirmação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4: CARROSSEL DO EXCALIDRAW (IMAGEM + DESCRIÇÃO DINÂMICA) -->
+  <section id="arquitetura" class="section">
+    <div class="container">
+      <h2 class="section-title">Arquitetura & Fluxo (Excalidraw)</h2>
+      <p class="section-desc">Navegue pelas etapas do sistema para ver cada diagrama e sua explicação.</p>
+
+      <div class="carousel-card">
+        <div class="carousel-grid">
+          <!-- Coluna da Imagem -->
+          <div class="carousel-media">
+            <img
+              id="carousel-img"
+              src="img/casos_de_uso.png"
+              alt="Diagrama do Excalidraw"
+              onerror="this.style.display='none'; document.getElementById('carousel-fallback').style.display='flex';"
+            />
+            <div id="carousel-fallback" class="media-placeholder">
+              <strong id="fallback-title">Imagem não encontrada</strong>
+              <span>Exporte este quadro do Excalidraw como PNG e salve em <code id="fallback-path">img/casos_de_uso.png</code></span>
+            </div>
+          </div>
+
+          <!-- Coluna da Descrição Sincronizada -->
+          <div class="carousel-info">
+            <span id="carousel-step" class="tag">Etapa 1 de 5</span>
+            <h3 id="carousel-title">Casos de Uso</h3>
+            <p id="carousel-desc">
+              Mostra a tela principal de objetos perdidos e os dois gatilhos centrais do sistema: cadastrar um novo item encontrado e reivindicar um item da lista.
+            </p>
+
+            <div class="carousel-controls">
+              <button type="button" id="btn-prev" class="btn-nav">← Anterior</button>
+              <div id="carousel-dots" class="carousel-dots"></div>
+              <button type="button" id="btn-next" class="btn-nav">Próximo →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 5: VITRINE (SIMULAÇÃO DO LAÇO DE REPETIÇÃO + REGRA IF/ELSE) -->
+  <section id="vitrine" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title">Vitrine do Sistema (Simulação MVP)</h2>
+      <p class="section-desc">
+        Na versão conectada ao banco, um <strong>laço de repetição (for / while)</strong> percorre a tabela <code>Item</code> e gera cada card abaixo automaticamente.
+      </p>
+
+      <!-- TROQUE AQUI: Edite os 3 cards abaixo com exemplos reais do projeto da equipe -->
+      <div class="grid-3">
+        <div class="card item-card">
+          <span class="status disponivel">Disponível</span>
+          <h3>Garrafa Térmica Metal</h3>
+          <p><strong>Descrição:</strong> Garrafa preta de 500ml com adesivo na tampa.</p>
+          <p><strong>Local:</strong> Laboratório 02 • 10/12</p>
+        </div>
+
+        <div class="card item-card">
+          <span class="status disponivel">Disponível</span>
+          <h3>Carregador Portátil Azul</h3>
+          <p><strong>Descrição:</strong> Power bank 10.000mAh com cabo curto USB-C.</p>
+          <p><strong>Local:</strong> Biblioteca • 09/12</p>
+        </div>
+
+        <div class="card item-card">
+          <span class="status pendente">Pendente</span>
+          <h3>Casaco Branco Feminino</h3>
+          <p><strong>Descrição:</strong> Moletom branco tamanho M deixado na cadeira.</p>
+          <p><strong>Local:</strong> Sala 104 • 08/12</p>
+        </div>
+      </div>
+
+      <div class="logic-box">
+        <h3>Regra de Decisão (if / else)</h3>
+        <!-- TROQUE AQUI: Regra if/else do Google Docs -->
+        <p><strong>SE (if):</strong> O aluno confirmar corretamente os dados e características do item → <strong>Liberar retirada</strong>.</p>
+        <p><strong>SENÃO (else):</strong> Os dados não baterem → <strong>Manter status como Pendente</strong> para conferência.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 6: BANCO DE DADOS & LGPD -->
+  <section id="lgpd" class="section">
+    <div class="container">
+      <h2 class="section-title">Privacidade & LGPD na Prática</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Minimização</h3>
+          <p>Coletamos apenas <strong>nome, matrícula e contato</strong>. Não pedimos CPF, RG ou endereço residencial.</p>
+        </div>
+        <div class="card">
+          <h3>2. Consentimento</h3>
+          <p>O formulário exige um <strong>checkbox obrigatório</strong> explicando que o contato será usado apenas para devolução.</p>
+        </div>
+        <div class="card">
+          <h3>3. Descarte</h3>
+          <p>Assim que o objeto é entregue ao dono, os dados pessoais de contato são excluídos do banco.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 7: EQUIPE (FOTO DO GRUPO + INTEGRANTES) -->
+  <section id="equipe" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title">Nossa Equipe</h2>
+      <p class="section-desc">Time multidisciplinar do Ideathon FASUP (GTI 1º Período + ADS 3º Período).</p>
+
+      <div class="team-grid">
+        <div class="team-photo-frame">
+          <!-- TROQUE AQUI: Salve a foto da equipe como "equipe.jpg" dentro da pasta "img/" -->
+          <img
+            src="img/equipe.jpg"
+            alt="Foto da equipe do projeto"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="media-placeholder team-placeholder">
+            <strong>Foto da Equipe</strong>
+            <span>Tire uma foto do grupo no laboratório e salve em <code>img/equipe.jpg</code></span>
+          </div>
+        </div>
+
+        <div class="card team-list-card">
+          <h3>Integrantes & Papéis</h3>
+          <!-- TROQUE AQUI: Nomes, cursos e links de LinkedIn/GitHub da equipe -->
+          <ul class="team-list">
+            <li>
+              <strong>Nome do Integrante 1</strong> — GTI (1º Período) • <em>Ideação & Pitch</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+            <li>
+              <strong>Nome do Integrante 2</strong> — GTI (1º Período) • <em>LGPD & Regras</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+            <li>
+              <strong>Nome do Integrante 3</strong> — ADS (3º Período) • <em>Banco de Dados & Lógica</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+            <li>
+              <strong>Nome do Integrante 4</strong> — ADS (3º Período) • <em>Landing Page & GitHub Pages</em><br />
+              <a href="https://linkedin.com" target="_blank">LinkedIn</a> • <a href="https://github.com" target="_blank">GitHub</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <h3>TechFounder — Ideathon FASUP</h3>
+      <p>Projeto desenvolvido na oficina prática de Ideação, Lógica, Banco de Dados, LGPD e GitHub.</p>
+      <p class="footer-links">
+        <a href="https://github.com/" target="_blank">Ver Documentação (README.md) no GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
