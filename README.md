@@ -1,5 +1,7 @@
-# Nome do Projeto: [Escreva aqui o nome do projeto]
-> **[Escreva aqui a proposta de valor em 1 frase — Ex: Recupere objetos perdidos no campus]**
+# [Nome do Projeto] — Ideathon FASUP
+> **[Escreva aqui a proposta de valor em 1 frase — Ex: Recupere objetos perdidos no campus de forma rápida e segura]**
+>
+> **Guias de Apoio da Oficina:** [Passo a Passo do Ideathon (`GUIA-IDEATHON.md`)](./GUIA-IDEATHON.md) | [Publicando no GitHub Pages e LinkedIn (`GUIA-DEPLOY-LINKEDIN.md`)](./GUIA-DEPLOY-LINKEDIN.md)
 
 ---
 
@@ -12,45 +14,55 @@
 
 ---
 
-## 1. Problema e Solução
-- **Problema Real (A dor do dia a dia):** [Descreva em 1 ou 2 frases o problema que vocês observaram]
-- **Solução Proposta (O nosso MVP):** [Explique o que o sistema faz para resolver esse problema]
-- **Público-Alvo:** [Quem vai usar o sistema?]
+## Bloco 01 — O Problema (Dor Real no Dia a Dia)
+- **Cenário / Onde acontece:** [Descreva onde e como o problema ocorre hoje no campus ou no setor escolhido]
+- **Problema Real:** [Descreva em 1 ou 2 frases o prejuízo, perda de tempo ou transtorno causado hoje]
+- **Público-Alvo:** [Quem sofre com isso e vai usar o sistema?]
 
 ---
 
-## 2. Dois Casos de Uso Principais
-- **Caso de Uso 01 (Ação principal):** [Ex: Cadastrar item encontrado no campus]
-- **Caso de Uso 02 (Consulta/Ação secundária):** [Ex: Buscar e reivindicar objeto perdido]
+## Bloco 02 — A Solução (Nosso MVP & 2 Casos de Uso Principais)
+- **Solução Proposta (O nosso MVP):** [Explique de forma objetiva o que o sistema faz para resolver esse problema]
+- **Caso de Uso 01 (Ação de Entrada):** [Ex: Cadastrar item encontrado no campus]
+- **Caso de Uso 02 (Ação de Saída/Consulta):** [Ex: Buscar e reivindicar objeto perdido na vitrine]
 
 ---
 
-## 3. Lógica do Sistema
+## Bloco 03 — Justificativa & LGPD na Prática
+- **Por que construímos assim:** [Justifique o escopo enxuto e as escolhas de segurança para o usuário]
+- **3 Pilares da LGPD aplicados:**
+  - **Minimização:** [Por que esses dados são indispensáveis e quais dados sensíveis foram evitados? Ex: *Coletamos apenas nome, matrícula e contato, sem CPF ou endereço*]
+  - **Consentimento:** [Como o usuário autoriza o uso na tela? Ex: *Checkbox obrigatório explicando a finalidade exclusiva antes de salvar*]
+  - **Descarte:** [Quando os dados pessoais são excluídos ou anonimizados? Ex: *Logo após a entrega/conclusão do atendimento*]
+
+---
+
+## Bloco 04 — Validação do MVP (Lógica, Banco de Dados & Excalidraw)
 - **Regra de Decisão (`if / else`):**
-  - **Se (if):** [Condição] → [Ação do sistema]
-  - **Senão (else):** [Alternativa do sistema]
+  - **Se (`if`):** [Condição principal] → [Ação do sistema]
+  - **Senão (`else`):** [Alternativa do sistema / status pendente]
 - **Laço de Repetição (`for / while`):**
-  - [Explique o que o sistema percorre item por item — Ex: Para cada registro salvo no banco, exibe um card na tela até percorrer toda a lista]
+  - [Explique o que o sistema percorre item por item — Ex: *Para cada registro salvo no banco, exibe um card na vitrine até percorrer toda a lista*]
+- **Banco de Dados Mínimo (SQL):**
+  - **Tabela `Usuario`:** `id_usuario`, `nome_usuario`, `matricula`, `contato` *(apenas o mínimo necessário)*
+  - **Tabela `Item` (ou principal do projeto):** `id_item`, `nome_item`, `descricao`, `local_encontrado`, `data_recebimento`, `usuario_id`
+- **Diagramas do Excalidraw (salvos na pasta `img/`):**
+  - `01-casos-uso.png` — Tela principal e os 2 casos de uso
+  - `02-logica-if-else.png` — Fluxograma da regra de decisão
+  - `03-banco-dados.png` — Modelagem das tabelas mínimas (SQL)
+  - `04-laco-repeticao.png` — Funcionamento da vitrine em lista
+  - `05-lgpd.png` — Fluxo de consentimento e descarte de dados
 
 ---
 
-## 4. Banco de Dados e LGPD
-- **Quais dados serão salvos no banco?**
-  - **Tabela Usuário:** [Ex: `id_usuario`, `nome_usuario`, `matricula`, `contato` — apenas o mínimo necessário, sem CPF ou dados sensíveis]
-  - **Tabela Item:** [Ex: `id_item`, `nome_item`, `descricao`, `local_encontrado`, `data_recebimento`]
-- **LGPD na Prática:**
-  - **Minimização:** [Por que esses dados são indispensáveis e quais dados sensíveis foram evitados?]
-  - **Consentimento:** [Como o usuário autoriza o uso na tela? Ex: *Checkbox obrigatório explicando a finalidade antes de salvar*]
-  - **Descarte:** [Quando os dados pessoais são excluídos ou anonimizados? Ex: *Após a entrega/conclusão do atendimento*]
-
----
-
-## 5. Entrega e Vitrine (GitHub Pages)
-- **Link da Landing Page no ar:** [Acesse aqui](https://seu-usuario.github.io/nome-do-repositorio/)
+## Bloco 05 & 06 — Entrega, Vitrine e Próximos Passos
+- **Link da Landing Page no ar (GitHub Pages):** [Acesse aqui](https://seu-usuario.github.io/nome-do-repositorio/)
 - **Como a página representa o MVP:**
   - Exibe a proposta de valor principal no topo (*Hero*).
-  - Apresenta os **2 casos de uso**, o **carrossel de fluxo (Excalidraw)** e uma vitrine estática simulando os cards gerados pelo laço de repetição.
+  - Apresenta os **2 casos de uso**, o **carrossel de fluxo (Excalidraw)** e uma vitrine simulando os cards gerados pelo laço de repetição.
   - Inclui o aviso transparente de **LGPD** e a seção da equipe.
+- **Próximos Passos (Evolução pós-Ideathon):**
+  - Conectar a interface a um banco de dados SQL real e adicionar notificações automáticas por e-mail/WhatsApp.
 
 ---
 
